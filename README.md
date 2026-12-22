@@ -129,14 +129,11 @@ A deep learning application for kidney stone detection using CT scan images.
 - LinkedIn: [Mahesh Varma](https://www.linkedin.com/in/varma1327/)
 - Email: maheshvarma603@gmail.com
 - GitHub: [Maheshvarma1327](https://github.com/Maheshvarma1327)
-
+- Portfolio:https://varmaportfolio-coral.vercel.app/
 <div align="center">
 
 ### 💡 Learn. Build. Improve. Repeat.
 
 <img src="https://komarev.com/ghpvc/?username=Maheshvarma1327&label=Profile%20Views&color=0e75b6&style=flat" />
-## 🌐 Portfolio
-
-[View my portfolio](https://mahesh-varma-horizon.varma13272003.chatgpt.site)
 
 </div>
