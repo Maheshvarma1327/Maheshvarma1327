@@ -105,9 +105,11 @@ A deep learning application for kidney stone detection using CT scan images.
 
 ---
 
+
 ## 📈 Contribution Activity
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Maheshvarma1327&theme=tokyo-night&hide_border=true" />
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Maheshvarma1327&theme=react-dark)](https://github.com/Maheshvarma1327)
+
 
 ---
 
