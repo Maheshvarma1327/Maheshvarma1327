@@ -135,5 +135,8 @@ A deep learning application for kidney stone detection using CT scan images.
 ### 💡 Learn. Build. Improve. Repeat.
 
 <img src="https://komarev.com/ghpvc/?username=Maheshvarma1327&label=Profile%20Views&color=0e75b6&style=flat" />
+## 🌐 Portfolio
+
+[View my portfolio](https://mahesh-varma-horizon.varma13272003.chatgpt.site)
 
 </div>
